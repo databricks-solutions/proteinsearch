@@ -1,0 +1,6 @@
+gradio
+databricks-sdk
+numpy
+pandas
+mlflow
+biopython

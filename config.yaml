@@ -1,0 +1,26 @@
+steps_included:
+  ingest_pdb100: True
+  ingest_ur50: True
+  sampling_percent_ur50: 1 # optionally sample ur50 to a data subset for embedding for speed of testing
+
+embed_defaults:
+  models:
+    - "facebook/esm2_t6_8M_UR50D"
+    - "facebook/esm2_t12_35M_UR50D"
+    - "facebook/esm2_t30_150M_UR50D"
+  batch_sizes: # preconfigured bacth sizes that lead to good GPU memory usage on T4
+    - 120
+    - 70
+    - 40
+  build_pdb100_index_on: 0 # the model index (0-idxed) to use to actually build index on, ie 0 means first model in the "models:" above.
+  build_ur50_index_on: 0   # the model index (0-idxed) to use to actually build index on
+  endpoint_name: protein_search
+
+unity_catalog:
+  catalog: "protein_search"
+  schema: "protein_search"
+  data_volume: "datasets"
+  pdb100_table_bronze: "pdb100_bronze"
+  pdb100_table_silver: "pdb100_silver"
+  ur50_table_bronze: "ur50_bronze"
+  ur50_table_silver: "ur50_silver"

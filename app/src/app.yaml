@@ -1,0 +1,21 @@
+
+command: [
+  "python",
+  "app.py"
+]
+
+env:
+  - name: "ESM_SERVING_ENDPOINT"
+    valueFrom: "esm-serving-endpoint"
+  - name: "CATALOG"
+    value: "protein_search"
+  - name: "SCHEMA"
+    value: "protein_search"
+  - name: "ENDPOINT_NAME"
+    value: "protein_search"
+  - name: "INDEX_NAMES"
+    value: "pdb100__ur50"
+  - name: "pdb100"
+    value: "protein_search.protein_search.pdb100_silver_8M_index"
+  - name: "ur50"
+    value: "protein_search.protein_search.ur50_silver_8M_index"
