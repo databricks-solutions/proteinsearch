@@ -112,7 +112,7 @@ try:
 except Exception as e:
     print(f"Exception occurred while creating the app: {e}")
     if 'An app with the same name already exists.' in f"{e}":
-        print("App already exists, we'll just redeploy the code, but if you want to remake the app entirely, you cna delete and recreate")
+        print("App already exists, we'll just redeploy the code, but if you want to remake the app entirely, you can delete and recreate")
 
 deployment = w.apps.deploy_and_wait(
     app_name=my_app.name,

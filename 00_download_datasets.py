@@ -3,7 +3,7 @@
 # MAGIC # Download Required Datasets
 # MAGIC
 # MAGIC  - The config file allows you to set which catalog, schema we will use to download data into, and create tables, models etc in
-# MAGIC  - The config also allows you to choose which of two datasets (or both) to download, proces and embed
+# MAGIC  - The config also allows you to choose which of two datasets (or both) to download, process and embed
 # MAGIC  - we use two datasets:
 # MAGIC    - **PDB100:** a dataset derived from the Protein Data Bank (PDB), containing protein sequences from the SEQRES records. It is reasonably small (approx **1 million** sequences), focusing on high-quality, experimentally determined structures, useful for detailed structural analysis.
 # MAGIC    - **UniRef50:** a clustered set of sequences from the UniProt Knowledgebase, clustered at 50% sequence identity to reduce redundancy while maintaining diversity. This dataset is larger (approx **70 million** sequences) and more diverse than PDB100, useful for broader protein sequence analysis

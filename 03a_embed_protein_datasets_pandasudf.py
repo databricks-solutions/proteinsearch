@@ -134,9 +134,9 @@ if do_pdb100:
 
 # MAGIC %md
 # MAGIC # UR50 embedding - notes
-# MAGIC UR50 is a much larger dataset and embedding with a model like ESM2 may take a long time due to the attention mechanism, especialy on older GPUs like T4s
+# MAGIC UR50 is a much larger dataset and embedding with a model like ESM2 may take a long time due to the attention mechanism, especially on older GPUs like T4s
 # MAGIC
-# MAGIC For large scale embedding with niche embedding model types we may recommend using torch datasets in the pandasUDF, and using more recent protein mbeddding models with newer atention mechanisms and newer GPUs with larger memory (also allows for larger batches, as well as more recent architecture enhancements and CUDA versions)
+# MAGIC For large scale embedding with niche embedding model types we may recommend using torch datasets in the pandasUDF, and using more recent protein embedding models with newer attention mechanisms and newer GPUs with larger memory (also allows for larger batches, as well as more recent architecture enhancements and CUDA versions)
 
 # COMMAND ----------
 

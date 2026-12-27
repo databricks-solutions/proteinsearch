@@ -117,7 +117,7 @@ result = query_vs(
 
 # MAGIC %md
 # MAGIC ## We can also time the UR50 search
-# MAGIC  - timing do appear in the trace, but of cource we can profile with python time library over repeats too
+# MAGIC  - timings do appear in the trace, but of course we can profile with python time library over repeats too
 # MAGIC  - timings here reflect 5% of UR50 being indexed, which is about 3.5M proteins
 # MAGIC  - latency scales very well for vector search with latency scaling from 300ms for 1M embeddings to 500ms for 1Bn embeddings on storage optimized endpoints
 # MAGIC    - note our timing here on this 3.5M embedding storage optimized is in line with these estimates 
