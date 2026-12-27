@@ -5,8 +5,8 @@
 # MAGIC  - If using larger datasets (ie not subsampling uniref for instance) you may want to upgrade the compute on the model serving endpoint to a larger number of T4 GPUs or A10s/A100s.
 # MAGIC     - For increased throughput you can develop more complex code to handle this
 # MAGIC     - we provide two other examples of this in this repo:
-# MAGIC       - "03a_embed..." notebook :  Orchestrate with park using pandasUDF with GPU instance type classic compute with multiple GPUs
-# MAGIC       - "SCG_embedding" directory : contains notebooks and instructions for using serverless GPU compute (SGC, beta release) and StreamingDatasets on Databricks which allows for very custom but very weel controlled CUDA streams and more complex logic. For datasets in excess of 10M seequences it might be prefererable to use this option.
+# MAGIC       - "03a_embed..." notebook :  Orchestrate with Spark using pandasUDF with GPU instance type classic compute with multiple GPUs
+# MAGIC       - "SCG_embedding" directory : contains notebooks and instructions for using serverless GPU compute (SGC, beta release) and StreamingDatasets on Databricks which allows for very custom but very well controlled CUDA streams and more complex logic. For datasets in excess of 10M sequences it might be preferable to use this option.
 
 # COMMAND ----------
 

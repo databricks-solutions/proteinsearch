@@ -92,7 +92,7 @@ model_sizes = {
 # COMMAND ----------
 
 # MAGIC %md
-# MAGIC NOTE - lets build on same endpoint for now
+# MAGIC NOTE - let's build on same endpoint for now
 
 # COMMAND ----------
 
